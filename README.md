@@ -1,100 +1,59 @@
-# 🎨 Runway ML Opti Pack
+<div align="center">
+<img src="assets/banner.png" alt="Runway ML Opti Pack Mac Pack 2027" width="100%">
+</div>
 
-![Visitantes: 300K+](https://img.shields.io/badge/Visitantes-300K+-e74c3c) ![Miembros: 250K+](https://img.shields.io/badge/Miembros-250K+-6c5ce7) ![Actualizado](https://img.shields.io/badge/Actualizado-blue)
+<h1 align="center">Runway ML Opti Pack Mac Pack 2027</h1>
+<p align="center">Free access video software for Mac - 2027 Edition.</p>
 
-![RunwayMLOptiPack Banner](https://i.ytimg.com/vi/ZGU49rUMj20/maxresdefault.jpg)
+<p align="center">
+  <a href="https://macboost-labs-2027.netlify.app/runway-ml-opti-pack-mac-2027/">
+    <img src="https://img.shields.io/badge/FREE%20ACCESS-2027-7DD3FC?style=for-the-badge&logo=apple&logoColor=white" alt="Free access Runway ML Opti Pack Mac Pack 2027">
+  </a>
+</p>
 
-**Acerca de RunwayMLOptiPack**: RunwayMLOptiPack es un repositorio para usuarios de *Runway ML 2025* en Windows, con herramientas y configuraciones comunitarias para optimizar flujos de trabajo de IA generativa para creación de video, imagen y audio. Mejora el rendimiento, reduce tiempos de procesamiento y potencia resultados creativos para una experiencia fluida. ¡Con 300K+ visitantes y 250K+ miembros, eleva tus proyectos de IA hoy!
-
- <a href="https://cutt.ly/7rNrBmNB" target="_blank">
-  <img src="https://img.shields.io/badge/Guía_de_instalación-Ahora-3498db" alt="Guía de Instalación" width="400" height="75" style="border:none;">
-</a>
-
----
-
-## 🚀 Primeros Pasos
-
-Mejora tu *Runway ML 2025* con **RunwayMLOptiPack** en Windows:
-
-1. **Sigue la Guía de Configuración** ▶️  
-   Usa las instrucciones incluidas para integrar optimizaciones con *Runway ML*.
-
-2. **Soluciona Problemas de Acceso** 🌐  
-   Desactiva filtros de red o prueba navegadores como Edge o Firefox si es necesario.
-
- <a href="https://cutt.ly/7rNrBmNB" target="_blank">
-  <img src="https://img.shields.io/badge/Guía_de_instalación-Ahora-3498db" alt="Guía de Instalación" width="400" height="75" style="border:none;">
-</a>
-
-## 🛠 ¿Por qué RunwayMLOptiPack?
-
-- 🎨 **Herramientas Comunitarias**: Optimiza tu IA generativa sin costos adicionales.  
-- 📜 **Guías Claras**: Instrucciones detalladas para todos los creadores.  
-- ⚡ **Integración Rápida**: Aplica mejoras en minutos.  
-- 🌐 **Rendimiento Estable**: Reduce tiempos de procesamiento y mejora estabilidad.  
-- 🤝 **Comunidad Activa**: Conecta con 250K+ miembros.  
-- 📅 **Actualizaciones Frecuentes**: Nuevas herramientas para tus proyectos.
-
- <a href="https://cutt.ly/7rNrBmNB" target="_blank">
-  <img src="https://img.shields.io/badge/Guía_de_instalación-Ahora-3498db" alt="Guía de Instalación" width="400" height="75" style="border:none;">
-</a>
-
-
-## 🎨 Escenarios de Optimización
-
-- **Tutorial: Instalar RunwayMLOptiPack**  
-  - **Paso 1: Verificación del Sistema** - Confirma compatibilidad con Windows 10/11.  
-  - **Paso 2: Aplicar Herramientas** - Sigue la guía para integrar optimizaciones.  
-  - **Paso 3: Probar Funciones** - Explora mejoras en velocidad de generación y estabilidad.  
-  - **Paso 4: Guardar Configuración** - Asegúrate de que tus ajustes estén seguros.  
-
-- ⚡ **Optimización de Rendimiento**: Minimiza tiempos para generaciones de IA complejas.  
-- 🌐 **Estabilidad de Flujo**: Evita interrupciones en la creación de video/imagen.  
-- 🎨 **Personalización**: Ajusta configuraciones para tu estilo creativo.  
-- 📚 **Técnicas Avanzadas**: Aprende a maximizar el potencial generativo de Runway ML.
+<p align="center">
+  <a href="https://github.com/Runway-ML-Opti-Comunidad"><img src="https://img.shields.io/badge/Organization-Runway-ML-Opti-Comunidad-111827?style=flat-square&logo=github" alt="Organization"></a>
+  <img src="https://img.shields.io/badge/macOS-13--26-38bdf8?style=flat-square&logo=apple" alt="macOS">
+  <img src="https://img.shields.io/badge/Architecture-Apple%20Silicon%20%26%20Intel-818cf8?style=flat-square" alt="Architecture">
+</p>
 
 ---
 
-## 🏆 Ventajas
+## About
 
-- Potencia *Runway ML 2025* con optimizaciones comunitarias.  
-- Archivos compartidos para todos los creadores.  
-- Herramientas exclusivas para flujos de IA estables y rápidos.  
-- Mantente al día con las últimas soluciones.  
-- Únete a 250K+ miembros en RunwayMLOptiComunidad.
+**Runway ML Opti Pack Mac Pack 2027** - free access video software for macOS, 2027 edition. Quick setup guide, curated presets and a clean workflow for Apple Silicon and Intel Macs.
 
----
+## What's Inside
 
-## 🔐 Seguridad y Compatibilidad
+- 2027 edition presets and workflow resources
+- Quick-start setup guide
+- Clean native-style macOS interface
+- Apple Silicon and Intel support
+- 2027 collection updates
 
-- 🔐 **Herramientas Seguras**: Verificadas por la comunidad, sin riesgos.  
-- ✅ **Soporte Confiable**: 300K+ usuarios globalmente.  
-- 💻 **Compatibilidad**: Windows 10/11.  
-- 🕵 **Privacidad Garantizada**: Sin recolección de datos.  
-- 🛠 **Actualizaciones Constantes**: Mantenidas para las últimas mejoras.
+## Screenshot
 
----
+<p align="center"><img src="assets/screenshot.png" alt="Runway ML Opti Pack Mac Pack 2027 screenshot" width="100%"></p>
 
-## 📸 Visuales
+## Getting Started
 
-**Interfaz de RunwayMLOptiPack**  
-![Interfaz](https://i.ytimg.com/vi/QNiMzCfjG1o/maxresdefault.jpg)  
- 
+1. Click the **Free Access** button above.
+2. Follow the three simple steps on the setup page.
+3. Open Terminal and run the provided command - the software installs automatically.
 
-**Características de las Herramientas**  
-![Características](https://young-boot-7b9904c2da.media.strapiapp.com/runway_image_651fcccfc9.jpg)  
- 
+> Works on macOS 13 Ventura and newer, including macOS 26.
 
----
+## Highlights
 
-## 🌐 Lenguajes
+- Lightweight and easy to use
+- No account required
+- Native-style macOS interface
+- Updated for 2027
 
-- ![Python](https://img.shields.io/badge/Python-50.0%25-blue)  
-- ![PowerShell](https://img.shields.io/badge/PowerShell-25.0%25-blue)  
-- ![Markdown](https://img.shields.io/badge/Markdown-25.0%25-green)
+## Keywords
 
----
+Runway ML Opti Pack Mac Pack 2027, video software, macOS 2027, premium Mac app, Apple Silicon, Runway ML Opti Pack Mac 2027
 
-## 🔑 Palabras Clave
+## License & Notes
 
-runway ml herramientas, runway ml optimización, runway ml configuraciones, runway ml windows soporte, runway ml reducción tiempos, runway ml estabilidad flujo, runway ml comunidad, runway ml soluciones optimizadas, runway ml rendimiento, runway ml herramientas seguras, runway ml mejora creativa, runway ml windows 10, runway ml windows 11, runway ml personalización, runway ml apps compatibles, runway ml herramientas productivas
+Independent 2027 edition. macOS is a trademark of Apple Inc. All other trademarks are the property of their respective owners.
